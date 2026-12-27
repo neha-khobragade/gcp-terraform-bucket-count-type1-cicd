@@ -9,7 +9,7 @@ terraform {
   }
 
   backend "gcs" {
-    bucket = "neha-tfstate-vm-bucket-cicd"
+    bucket = "neha-tfstate-bucket-count-cicd"
     prefix = "terraform/buckets"
   }
 }
